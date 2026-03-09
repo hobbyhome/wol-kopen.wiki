@@ -62,6 +62,10 @@ Goed onderhoud verlengt de levensduur van wol aanzienlijk. Was wol bij voorkeur 
 
 Wol is van nature een duurzame vezel. Het materiaal is hernieuwbaar, biologisch afbreekbaar en gaat bij goed onderhoud jarenlang mee. Door te kiezen voor kwaliteitswol en tijdloze projecten te maken, draag je bij aan een duurzamere manier van handwerken. Ook het hergebruiken van wolresten helpt verspilling te verminderen.
 
+## Wol en Boeddha – creativiteit met een spirituele betekenis
+
+Wol wordt al eeuwen gebruikt voor kleding en gebruiksvoorwerpen, ook binnen religieuze tradities. In sommige boeddhistische contexten werd wol bijvoorbeeld gebruikt voor praktische items zoals sandalen of kleding voor monniken. Tegenwoordig verbinden veel handwerkliefhebbers hun creatieve hobby’s met spiritualiteit. Denk aan het breien of haken van een [Boeddha](https://github.com/hobbyhome/boeddha/wiki)-figuurtje, het borduren van een lotus of een Boeddha-silhouet op een kussen, of het maken van meditatie-decoratie met wol. Zo’n handwerkproject kan niet alleen decoratief zijn, maar ook symbool staan voor rust, aandacht en innerlijke balans – waarden die nauw verbonden zijn met het boeddhisme en de betekenis van Boeddha als ‘de verlichte’. Het werken met wol nodigt bovendien uit tot concentratie en mindfulness, waardoor het creatieve proces zelf bijna een kleine meditatie kan worden.
+
 ## Veelgestelde vragen over wol kopen
 
 Wol is geschikt voor alle seizoenen omdat het temperatuurregulerend werkt. Fijne wolsoorten zoals merino en alpaca kriebelen meestal niet. Wol is verkrijgbaar in verschillende prijsklassen, waarbij duurdere wol vaak zachter is en langer meegaat.

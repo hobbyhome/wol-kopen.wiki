@@ -73,3 +73,5 @@ Wol is geschikt voor alle seizoenen omdat het temperatuurregulerend werkt. Fijne
 ## Conclusie: zo maak je de juiste keuze bij wol kopen
 
 Wol kopen is meer dan alleen een kleur kiezen. Door rekening te houden met het type wol, de dikte, het onderhoud en het doel van je project maak je een bewuste keuze die zorgt voor betere resultaten en meer plezier in het handwerken. Met deze complete gids ben je goed voorbereid om de juiste wol te kiezen voor elk handwerkproject.
+
+![Bron: pxhere.com](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRao4wgKGumKk8lW7MrSlZ4h5qNOhkR6oDk2w&s)
